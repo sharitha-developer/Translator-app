@@ -10,13 +10,8 @@ export default function HomePage(){
       </div>
       <div className="w-full text-right space-y-5 mt-20 mb-36">
         <h1 className="font-righteous text-4xl text-white uppercase">Translator App</h1>
-        <Link className="w-32 h-10 bg-gradient-to-r from-[#b6f492] to-[#338b93] rounded-full font-righteous font-bold text-lg uppercase text-gray-700 tracking-widest active:translate-y-[1px]"
-          to="TranslatorPage">Start</Link>
-        <button
-          
-        >
-          
-        </button>
+        <Link className="w-32 h-10 pt-2 px-10 py-1 mt-5 block ml-auto bg-gradient-to-r from-[#b6f492] to-[#338b93] rounded-full font-righteous font-bold text-lg uppercase text-gray-700 tracking-widest active:translate-y-[1px]"
+          to="translator">Start</Link>       
       </div>
     </div> 
 ); 
